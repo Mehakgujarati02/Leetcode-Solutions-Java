@@ -608,6 +608,7 @@ stay tuned!!!!!!
 ## Database
 |  |
 | ------- |
+| [0175-combine-two-tables](https://github.com/Mehakgujarati02/Leetcode-Solutions-Java/tree/master/0175-combine-two-tables) |
 | [0570-managers-with-at-least-5-direct-reports](https://github.com/Mehakgujarati02/Leetcode-Solutions-Java/tree/master/0570-managers-with-at-least-5-direct-reports) |
 | [0577-employee-bonus](https://github.com/Mehakgujarati02/Leetcode-Solutions-Java/tree/master/0577-employee-bonus) |
 | [0584-find-customer-referee](https://github.com/Mehakgujarati02/Leetcode-Solutions-Java/tree/master/0584-find-customer-referee) |
