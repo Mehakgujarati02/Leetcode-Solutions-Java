@@ -457,6 +457,7 @@ stay tuned!!!!!!
 ## Recursion
 |  |
 | ------- |
+| [0024-swap-nodes-in-pairs](https://github.com/Mehakgujarati02/Leetcode-Solutions-Java/tree/master/0024-swap-nodes-in-pairs) |
 | [0206-reverse-linked-list](https://github.com/Mehakgujarati02/Leetcode-Solutions-Java/tree/master/0206-reverse-linked-list) |
 | [0509-fibonacci-number](https://github.com/Mehakgujarati02/Leetcode-Solutions-Java/tree/master/0509-fibonacci-number) |
 | [3483-unique-3-digit-even-numbers](https://github.com/Mehakgujarati02/Leetcode-Solutions-Java/tree/master/3483-unique-3-digit-even-numbers) |
@@ -479,6 +480,7 @@ stay tuned!!!!!!
 |  |
 | ------- |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/Mehakgujarati02/Leetcode-Solutions-Java/tree/master/0019-remove-nth-node-from-end-of-list) |
+| [0024-swap-nodes-in-pairs](https://github.com/Mehakgujarati02/Leetcode-Solutions-Java/tree/master/0024-swap-nodes-in-pairs) |
 | [0206-reverse-linked-list](https://github.com/Mehakgujarati02/Leetcode-Solutions-Java/tree/master/0206-reverse-linked-list) |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/Mehakgujarati02/Leetcode-Solutions-Java/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
 ## Number Theory
