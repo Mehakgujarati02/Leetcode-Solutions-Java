@@ -22,7 +22,7 @@ class Solution {
 		while( cur != null ){
 			next = cur.next;
 			//find the right place to insert
-			while( pre.next != null && pre.next.val <= cur.val ){
+			while( pre.next != null && pre.next.val < cur.val ){
 				pre = pre.next;
 			}
 			//insert between pre and pre.next
