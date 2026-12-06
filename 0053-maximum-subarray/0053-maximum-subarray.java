@@ -4,11 +4,14 @@ class Solution {
     public int maxSubArray(int[] nums) {
         int max= Integer.MIN_VALUE; 
         int sum=0;
+
         for(int r=0; r< nums.length; r++){
+             if(sum <0) sum=0;//discard the negative prefix 
+
             sum+= nums[r];//extending the subarray
             max= Math.max(max, sum);
 
-            if(sum <0) sum=0;//discard the negative prefix 
+            
         }
         return max;
     }
