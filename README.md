@@ -47,6 +47,7 @@ stay tuned!!!!!!
 | [0213-house-robber-ii](https://github.com/Mehakgujarati02/Leetcode-Solutions-Java/tree/master/0213-house-robber-ii) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Mehakgujarati02/Leetcode-Solutions-Java/tree/master/0215-kth-largest-element-in-an-array) |
 | [0217-contains-duplicate](https://github.com/Mehakgujarati02/Leetcode-Solutions-Java/tree/master/0217-contains-duplicate) |
+| [0229-majority-element-ii](https://github.com/Mehakgujarati02/Leetcode-Solutions-Java/tree/master/0229-majority-element-ii) |
 | [0238-product-of-array-except-self](https://github.com/Mehakgujarati02/Leetcode-Solutions-Java/tree/master/0238-product-of-array-except-self) |
 | [0283-move-zeroes](https://github.com/Mehakgujarati02/Leetcode-Solutions-Java/tree/master/0283-move-zeroes) |
 | [0322-coin-change](https://github.com/Mehakgujarati02/Leetcode-Solutions-Java/tree/master/0322-coin-change) |
@@ -189,6 +190,7 @@ stay tuned!!!!!!
 | [0128-longest-consecutive-sequence](https://github.com/Mehakgujarati02/Leetcode-Solutions-Java/tree/master/0128-longest-consecutive-sequence) |
 | [0169-majority-element](https://github.com/Mehakgujarati02/Leetcode-Solutions-Java/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/Mehakgujarati02/Leetcode-Solutions-Java/tree/master/0217-contains-duplicate) |
+| [0229-majority-element-ii](https://github.com/Mehakgujarati02/Leetcode-Solutions-Java/tree/master/0229-majority-element-ii) |
 | [0242-valid-anagram](https://github.com/Mehakgujarati02/Leetcode-Solutions-Java/tree/master/0242-valid-anagram) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/Mehakgujarati02/Leetcode-Solutions-Java/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/Mehakgujarati02/Leetcode-Solutions-Java/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
@@ -260,6 +262,7 @@ stay tuned!!!!!!
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Mehakgujarati02/Leetcode-Solutions-Java/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/Mehakgujarati02/Leetcode-Solutions-Java/tree/master/0229-majority-element-ii) |
 | [1189-maximum-number-of-balloons](https://github.com/Mehakgujarati02/Leetcode-Solutions-Java/tree/master/1189-maximum-number-of-balloons) |
 | [1267-count-servers-that-communicate](https://github.com/Mehakgujarati02/Leetcode-Solutions-Java/tree/master/1267-count-servers-that-communicate) |
 | [3664-two-letter-card-game](https://github.com/Mehakgujarati02/Leetcode-Solutions-Java/tree/master/3664-two-letter-card-game) |
@@ -357,6 +360,7 @@ stay tuned!!!!!!
 | [0169-majority-element](https://github.com/Mehakgujarati02/Leetcode-Solutions-Java/tree/master/0169-majority-element) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Mehakgujarati02/Leetcode-Solutions-Java/tree/master/0215-kth-largest-element-in-an-array) |
 | [0217-contains-duplicate](https://github.com/Mehakgujarati02/Leetcode-Solutions-Java/tree/master/0217-contains-duplicate) |
+| [0229-majority-element-ii](https://github.com/Mehakgujarati02/Leetcode-Solutions-Java/tree/master/0229-majority-element-ii) |
 | [0242-valid-anagram](https://github.com/Mehakgujarati02/Leetcode-Solutions-Java/tree/master/0242-valid-anagram) |
 | [0435-non-overlapping-intervals](https://github.com/Mehakgujarati02/Leetcode-Solutions-Java/tree/master/0435-non-overlapping-intervals) |
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/Mehakgujarati02/Leetcode-Solutions-Java/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
@@ -555,6 +559,7 @@ stay tuned!!!!!!
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Mehakgujarati02/Leetcode-Solutions-Java/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/Mehakgujarati02/Leetcode-Solutions-Java/tree/master/0229-majority-element-ii) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
