@@ -23,6 +23,7 @@ stay tuned!!!!!!
 | [0045-jump-game-ii](https://github.com/Mehakgujarati02/Leetcode-Solutions-Java/tree/master/0045-jump-game-ii) |
 | [0046-permutations](https://github.com/Mehakgujarati02/Leetcode-Solutions-Java/tree/master/0046-permutations) |
 | [0047-permutations-ii](https://github.com/Mehakgujarati02/Leetcode-Solutions-Java/tree/master/0047-permutations-ii) |
+| [0049-group-anagrams](https://github.com/Mehakgujarati02/Leetcode-Solutions-Java/tree/master/0049-group-anagrams) |
 | [0053-maximum-subarray](https://github.com/Mehakgujarati02/Leetcode-Solutions-Java/tree/master/0053-maximum-subarray) |
 | [0054-spiral-matrix](https://github.com/Mehakgujarati02/Leetcode-Solutions-Java/tree/master/0054-spiral-matrix) |
 | [0055-jump-game](https://github.com/Mehakgujarati02/Leetcode-Solutions-Java/tree/master/0055-jump-game) |
@@ -189,6 +190,7 @@ stay tuned!!!!!!
 | [0013-roman-to-integer](https://github.com/Mehakgujarati02/Leetcode-Solutions-Java/tree/master/0013-roman-to-integer) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/Mehakgujarati02/Leetcode-Solutions-Java/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0030-substring-with-concatenation-of-all-words](https://github.com/Mehakgujarati02/Leetcode-Solutions-Java/tree/master/0030-substring-with-concatenation-of-all-words) |
+| [0049-group-anagrams](https://github.com/Mehakgujarati02/Leetcode-Solutions-Java/tree/master/0049-group-anagrams) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/Mehakgujarati02/Leetcode-Solutions-Java/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0128-longest-consecutive-sequence](https://github.com/Mehakgujarati02/Leetcode-Solutions-Java/tree/master/0128-longest-consecutive-sequence) |
 | [0169-majority-element](https://github.com/Mehakgujarati02/Leetcode-Solutions-Java/tree/master/0169-majority-element) |
@@ -232,6 +234,7 @@ stay tuned!!!!!!
 | [0030-substring-with-concatenation-of-all-words](https://github.com/Mehakgujarati02/Leetcode-Solutions-Java/tree/master/0030-substring-with-concatenation-of-all-words) |
 | [0032-longest-valid-parentheses](https://github.com/Mehakgujarati02/Leetcode-Solutions-Java/tree/master/0032-longest-valid-parentheses) |
 | [0043-multiply-strings](https://github.com/Mehakgujarati02/Leetcode-Solutions-Java/tree/master/0043-multiply-strings) |
+| [0049-group-anagrams](https://github.com/Mehakgujarati02/Leetcode-Solutions-Java/tree/master/0049-group-anagrams) |
 | [0091-decode-ways](https://github.com/Mehakgujarati02/Leetcode-Solutions-Java/tree/master/0091-decode-ways) |
 | [0125-valid-palindrome](https://github.com/Mehakgujarati02/Leetcode-Solutions-Java/tree/master/0125-valid-palindrome) |
 | [0131-palindrome-partitioning](https://github.com/Mehakgujarati02/Leetcode-Solutions-Java/tree/master/0131-palindrome-partitioning) |
@@ -360,6 +363,7 @@ stay tuned!!!!!!
 | [0015-3sum](https://github.com/Mehakgujarati02/Leetcode-Solutions-Java/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/Mehakgujarati02/Leetcode-Solutions-Java/tree/master/0016-3sum-closest) |
 | [0047-permutations-ii](https://github.com/Mehakgujarati02/Leetcode-Solutions-Java/tree/master/0047-permutations-ii) |
+| [0049-group-anagrams](https://github.com/Mehakgujarati02/Leetcode-Solutions-Java/tree/master/0049-group-anagrams) |
 | [0056-merge-intervals](https://github.com/Mehakgujarati02/Leetcode-Solutions-Java/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/Mehakgujarati02/Leetcode-Solutions-Java/tree/master/0075-sort-colors) |
 | [0147-insertion-sort-list](https://github.com/Mehakgujarati02/Leetcode-Solutions-Java/tree/master/0147-insertion-sort-list) |
