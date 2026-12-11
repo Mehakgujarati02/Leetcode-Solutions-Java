@@ -1,10 +1,11 @@
 class Solution {
     public int maxProduct(int[] nums) {
-        //here cant really use two pointers to calculate product as there are -ve elements also, so we'll use modified 
-        int maxPro= nums[0];//here i keep min product and max product stored
+        //here cant really use two pointers to calculate product as there are -ve elements also, so we'll use modified
+        //here i keep max product and min product stored, fixed one pointer and another will be traversed
+        int maxPro= nums[0]; 
         int minPro= nums[0];
 
-        int ans= nums[0];
+        int ans= nums[0];//here not initiating it as 0, because in case of only 1 elemnet in an array, the product would be self thats why
 
         for(int i= 1; i< nums.length; i++){
             int curr= nums[i];
