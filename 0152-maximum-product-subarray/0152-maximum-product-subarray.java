@@ -8,16 +8,15 @@ class Solution {
         int ans= nums[0];//here not initiating it as 0, because in case of only 1 elemnet in an array, the product would be self thats why
 
         for(int i= 1; i< nums.length; i++){
-            int curr= nums[i];
 
-            if(curr < 0){
+            if(nums[i] < 0){
                 int temp= maxPro;
                 maxPro= minPro;
                 minPro= temp;
 
             }
-            maxPro= Math.max(curr, maxPro* curr);
-            minPro= Math.min(curr, minPro* curr);
+            maxPro= Math.max(nums[i], maxPro* nums[i]);
+            minPro= Math.min(nums[i], minPro* nums[i]);
 
             ans= Math.max(ans, maxPro );
         
