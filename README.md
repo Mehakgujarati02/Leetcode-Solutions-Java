@@ -434,6 +434,7 @@ stay tuned!!!!!!
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/Mehakgujarati02/Leetcode-Solutions-Java/tree/master/0094-binary-tree-inorder-traversal) |
+| [0098-validate-binary-search-tree](https://github.com/Mehakgujarati02/Leetcode-Solutions-Java/tree/master/0098-validate-binary-search-tree) |
 | [0102-binary-tree-level-order-traversal](https://github.com/Mehakgujarati02/Leetcode-Solutions-Java/tree/master/0102-binary-tree-level-order-traversal) |
 | [0103-binary-tree-zigzag-level-order-traversal](https://github.com/Mehakgujarati02/Leetcode-Solutions-Java/tree/master/0103-binary-tree-zigzag-level-order-traversal) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/Mehakgujarati02/Leetcode-Solutions-Java/tree/master/0104-maximum-depth-of-binary-tree) |
@@ -446,6 +447,7 @@ stay tuned!!!!!!
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/Mehakgujarati02/Leetcode-Solutions-Java/tree/master/0094-binary-tree-inorder-traversal) |
+| [0098-validate-binary-search-tree](https://github.com/Mehakgujarati02/Leetcode-Solutions-Java/tree/master/0098-validate-binary-search-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/Mehakgujarati02/Leetcode-Solutions-Java/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/Mehakgujarati02/Leetcode-Solutions-Java/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0199-binary-tree-right-side-view](https://github.com/Mehakgujarati02/Leetcode-Solutions-Java/tree/master/0199-binary-tree-right-side-view) |
@@ -457,6 +459,7 @@ stay tuned!!!!!!
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/Mehakgujarati02/Leetcode-Solutions-Java/tree/master/0094-binary-tree-inorder-traversal) |
+| [0098-validate-binary-search-tree](https://github.com/Mehakgujarati02/Leetcode-Solutions-Java/tree/master/0098-validate-binary-search-tree) |
 | [0102-binary-tree-level-order-traversal](https://github.com/Mehakgujarati02/Leetcode-Solutions-Java/tree/master/0102-binary-tree-level-order-traversal) |
 | [0103-binary-tree-zigzag-level-order-traversal](https://github.com/Mehakgujarati02/Leetcode-Solutions-Java/tree/master/0103-binary-tree-zigzag-level-order-traversal) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/Mehakgujarati02/Leetcode-Solutions-Java/tree/master/0104-maximum-depth-of-binary-tree) |
@@ -693,4 +696,8 @@ stay tuned!!!!!!
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/Mehakgujarati02/Leetcode-Solutions-Java/tree/master/1201-ugly-number-iii) |
+## Binary Search Tree
+|  |
+| ------- |
+| [0098-validate-binary-search-tree](https://github.com/Mehakgujarati02/Leetcode-Solutions-Java/tree/master/0098-validate-binary-search-tree) |
 <!---LeetCode Topics End-->
