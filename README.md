@@ -317,6 +317,7 @@ stay tuned!!!!!!
 | [0509-fibonacci-number](https://github.com/Mehakgujarati02/Leetcode-Solutions-Java/tree/master/0509-fibonacci-number) |
 | [0523-continuous-subarray-sum](https://github.com/Mehakgujarati02/Leetcode-Solutions-Java/tree/master/0523-continuous-subarray-sum) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Mehakgujarati02/Leetcode-Solutions-Java/tree/master/0628-maximum-product-of-three-numbers) |
+| [0672-bulb-switcher-ii](https://github.com/Mehakgujarati02/Leetcode-Solutions-Java/tree/master/0672-bulb-switcher-ii) |
 | [0836-rectangle-overlap](https://github.com/Mehakgujarati02/Leetcode-Solutions-Java/tree/master/0836-rectangle-overlap) |
 | [0877-stone-game](https://github.com/Mehakgujarati02/Leetcode-Solutions-Java/tree/master/0877-stone-game) |
 | [1137-n-th-tribonacci-number](https://github.com/Mehakgujarati02/Leetcode-Solutions-Java/tree/master/1137-n-th-tribonacci-number) |
@@ -457,6 +458,7 @@ stay tuned!!!!!!
 | [0104-maximum-depth-of-binary-tree](https://github.com/Mehakgujarati02/Leetcode-Solutions-Java/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/Mehakgujarati02/Leetcode-Solutions-Java/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0199-binary-tree-right-side-view](https://github.com/Mehakgujarati02/Leetcode-Solutions-Java/tree/master/0199-binary-tree-right-side-view) |
+| [0672-bulb-switcher-ii](https://github.com/Mehakgujarati02/Leetcode-Solutions-Java/tree/master/0672-bulb-switcher-ii) |
 | [0733-flood-fill](https://github.com/Mehakgujarati02/Leetcode-Solutions-Java/tree/master/0733-flood-fill) |
 | [1267-count-servers-that-communicate](https://github.com/Mehakgujarati02/Leetcode-Solutions-Java/tree/master/1267-count-servers-that-communicate) |
 | [3310-remove-methods-from-project](https://github.com/Mehakgujarati02/Leetcode-Solutions-Java/tree/master/3310-remove-methods-from-project) |
@@ -482,6 +484,7 @@ stay tuned!!!!!!
 | [0199-binary-tree-right-side-view](https://github.com/Mehakgujarati02/Leetcode-Solutions-Java/tree/master/0199-binary-tree-right-side-view) |
 | [0322-coin-change](https://github.com/Mehakgujarati02/Leetcode-Solutions-Java/tree/master/0322-coin-change) |
 | [0429-n-ary-tree-level-order-traversal](https://github.com/Mehakgujarati02/Leetcode-Solutions-Java/tree/master/0429-n-ary-tree-level-order-traversal) |
+| [0672-bulb-switcher-ii](https://github.com/Mehakgujarati02/Leetcode-Solutions-Java/tree/master/0672-bulb-switcher-ii) |
 | [0733-flood-fill](https://github.com/Mehakgujarati02/Leetcode-Solutions-Java/tree/master/0733-flood-fill) |
 | [0994-rotting-oranges](https://github.com/Mehakgujarati02/Leetcode-Solutions-Java/tree/master/0994-rotting-oranges) |
 | [1267-count-servers-that-communicate](https://github.com/Mehakgujarati02/Leetcode-Solutions-Java/tree/master/1267-count-servers-that-communicate) |
@@ -541,6 +544,7 @@ stay tuned!!!!!!
 | [0137-single-number-ii](https://github.com/Mehakgujarati02/Leetcode-Solutions-Java/tree/master/0137-single-number-ii) |
 | [0201-bitwise-and-of-numbers-range](https://github.com/Mehakgujarati02/Leetcode-Solutions-Java/tree/master/0201-bitwise-and-of-numbers-range) |
 | [0645-set-mismatch](https://github.com/Mehakgujarati02/Leetcode-Solutions-Java/tree/master/0645-set-mismatch) |
+| [0672-bulb-switcher-ii](https://github.com/Mehakgujarati02/Leetcode-Solutions-Java/tree/master/0672-bulb-switcher-ii) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/Mehakgujarati02/Leetcode-Solutions-Java/tree/master/3644-maximum-k-to-sort-a-permutation) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/Mehakgujarati02/Leetcode-Solutions-Java/tree/master/3882-minimum-xor-path-in-a-grid) |
 ## Monotonic Stack
