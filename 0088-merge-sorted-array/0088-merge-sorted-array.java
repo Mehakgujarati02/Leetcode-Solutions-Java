@@ -15,4 +15,4 @@ class Solution {
             right--;
         }        
     }
-}//tc:- O(n) , sc:- O(1) /optimized approach
+}//tc:- O(n) , sc:- O(1), optimized approach
