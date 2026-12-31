@@ -14,7 +14,8 @@ class Solution {
                 pos[p2] = sum % 10;
                 pos[p1] += sum / 10;
             }
-        }    
+        } 
+           
         StringBuilder sb = new StringBuilder();
 
         for (int num : pos) {
@@ -25,4 +26,4 @@ class Solution {
 
         return sb.length() == 0 ? "0" : sb.toString();
     }
-}
+}      //tc:- O(m* n) abd sc:- O(m+ n)
