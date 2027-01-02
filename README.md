@@ -218,6 +218,7 @@ stay tuned!!!!!!
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/Mehakgujarati02/Leetcode-Solutions-Java/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Mehakgujarati02/Leetcode-Solutions-Java/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/Mehakgujarati02/Leetcode-Solutions-Java/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
+| [1796-second-largest-digit-in-a-string](https://github.com/Mehakgujarati02/Leetcode-Solutions-Java/tree/master/1796-second-largest-digit-in-a-string) |
 | [2404-most-frequent-even-element](https://github.com/Mehakgujarati02/Leetcode-Solutions-Java/tree/master/2404-most-frequent-even-element) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/Mehakgujarati02/Leetcode-Solutions-Java/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 | [2747-count-zero-request-servers](https://github.com/Mehakgujarati02/Leetcode-Solutions-Java/tree/master/2747-count-zero-request-servers) |
@@ -261,6 +262,7 @@ stay tuned!!!!!!
 | [1249-minimum-remove-to-make-valid-parentheses](https://github.com/Mehakgujarati02/Leetcode-Solutions-Java/tree/master/1249-minimum-remove-to-make-valid-parentheses) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/Mehakgujarati02/Leetcode-Solutions-Java/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/Mehakgujarati02/Leetcode-Solutions-Java/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
+| [1796-second-largest-digit-in-a-string](https://github.com/Mehakgujarati02/Leetcode-Solutions-Java/tree/master/1796-second-largest-digit-in-a-string) |
 | [1844-replace-all-digits-with-characters](https://github.com/Mehakgujarati02/Leetcode-Solutions-Java/tree/master/1844-replace-all-digits-with-characters) |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/Mehakgujarati02/Leetcode-Solutions-Java/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Mehakgujarati02/Leetcode-Solutions-Java/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
